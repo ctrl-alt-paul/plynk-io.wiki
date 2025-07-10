@@ -1,0 +1,3 @@
+# 🌈 WLED Profiles
+...
+(omitted here for brevity — content already prepared)

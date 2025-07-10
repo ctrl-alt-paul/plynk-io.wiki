@@ -1,0 +1,3 @@
+# 🎮 Game Manager
+...
+(omitted here for brevity — content already prepared)

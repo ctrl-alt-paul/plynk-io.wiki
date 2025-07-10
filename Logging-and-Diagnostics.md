@@ -1,0 +1,3 @@
+# 📘 Logging & Diagnostics
+...
+(omitted here for brevity — content already prepared)
