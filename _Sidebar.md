@@ -1,11 +1,9 @@
-# 📚 PLYNK-IO Wiki
+# 📚 PLYNK-IO Documentation
 
-- [Home](Home)
-- [Dashboard](Dashboard)
-- [Game Manager](Game-Manager)
-- [Memory Manager](Memory-Manager)
-- [Message Manager](Message-Manager)
-- [Device Manager](Device-Manager)
-- [WLED Profiles](WLED-Profiles)
-- [Community System Profiles](Community-System-Profiles)
-- [Logging and Diagnostics](Logging-and-Diagnostics)
+- [🧠 Getting Started](Getting-Started)
+  - [🚀 What is PLYNK-IO?](Getting-Started#-what-is-plynk-io)
+  - [💻 Installing & Launching](Getting-Started#-installing--launching)
+  - [🧭 App Layout Overview](Getting-Started#-app-layout-overview)
+  - [✅ What You’ll Need](Getting-Started#-what-youll-need)
+...
+(continued full structure)
