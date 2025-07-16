@@ -1,4 +1,3 @@
-
 # 📚 PLYNK-IO Wiki
 
 - [🎮 PLYNK-IO — Player Link, Input Output](Home)
@@ -90,3 +89,10 @@
   - [📤 Export & Management](Logging-and-Diagnostics#-export--management)
   - [🔌 Backend Integration](Logging-and-Diagnostics#-backend-integration)
   - [🚀 Performance Features](Logging-and-Diagnostics#-performance-features)
+
+- [👨‍💻 Developer & Contributor Docs](#)
+  - [🧱 Architecture](Architecture)
+  - [🧑‍💻 Developer Setup](Developer-Setup)
+  - [🧾 Environment Variables](Env-Variables)
+  - [🧬 Profile Schema](Profile-Schema)
+  - [🤝 Contributing](Contributing)
