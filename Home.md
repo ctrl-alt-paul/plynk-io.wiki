@@ -29,6 +29,7 @@ Also in the works is PLYNK, a frontend game launcher (think LaunchBox, but less 
 - 🎨 **LED Effects** — fully map game values to segment colours, brightness, and animation profiles  
 - 📈 **Live Dashboard** — monitor game data, output activity, device health and logging in real time  
 - 📦 **JSON Config Profiles** — portable, shareable, editable outside the app
+- ⚡ **Scripts** — create custom automation sequences with conditional logic and device control
 - 🌐 **GitHub Community Integration** — submit, browse, import, and vote on memory/message profiles  
   - 🗳️ **Feedback System** — vote ✅ 🟡 ❌ on community profiles and leave feedback in-app  
   - 🧾 **Profile Submission Tools** — submit your own profiles to GitHub directly from the app  
@@ -110,6 +111,17 @@ Advanced lighting logic:
 - Define segments, effect IDs, brightness, and RGB colour
 - Can control multiple segments from a single game variable
 - WLED config import support
+
+---
+
+### ⚡ Scripts
+Custom automation sequences:
+- Create programmable logic with If/ElseIf/Else conditional statements
+- Control PacDrive, WLED, Serial devices, and program execution
+- Test scripts with simulated input values in real-time
+- Chain multiple steps for sophisticated automation sequences
+- Drag-and-drop step reordering and visual script editing
+- Enable/disable scripts without deletion for easy management
 
 ---
 

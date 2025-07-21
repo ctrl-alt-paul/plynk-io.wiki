@@ -59,6 +59,17 @@
   - [🔧 Troubleshooting](Device-Manager#-troubleshooting)
   - [💡 Pro Tips](Device-Manager#-pro-tips)
 
+- [⚡ Scripts](Scripts)
+  - [🚀 Quick Start Guide](Scripts#-quick-start-guide)
+  - [⚙️ Script Types & Actions](Scripts#️-script-types--actions)
+  - [🎮 Device Integration](Scripts#-device-integration)
+  - [🧠 Conditional Logic](Scripts#-conditional-logic)
+  - [🧪 Script Testing](Scripts#-script-testing)
+  - [💾 Script Management](Scripts#-script-management)
+  - [🔧 Troubleshooting](Scripts#-troubleshooting)
+  - [🚀 Advanced Features](Scripts#-advanced-features)
+  - [💡 Pro Tips](Scripts#-pro-tips)
+
 - [🌈 WLED Profiles](WLED-Profiles)
   - [📋 Quick Start Guide](WLED-Profiles#-quick-start-guide)
   - [🔧 Device Setup First Using Import](WLED-Profiles#-device-setup-first-using-import-recommended)
