@@ -87,8 +87,6 @@ You can submit profiles for community use directly from:
 - Memory Manager ➜ **Submit to Community**  
 - Message Manager ➜ **Submit to Community**
 
-Only `source: "user"` rows are eligible.
-
 Submission form includes:
 
 - List of outputs to include (memory or message)  
@@ -98,15 +96,6 @@ Submission form includes:
 Once submitted:
 
 - Profile is uploaded to GitHub as a new issue  
-- It’s tagged with `memory-profile` or `message-profile`, `pending-verify`, and the emulator label (e.g., `teknoparrot`)  
-- JSON is embedded in a fenced code block  
-- Metadata (`_meta`) is added to your local copy:
-
-```json
-"_meta": {
-  "issue": 142,
-  "submittedBy": "YourGitHubUser",
-  "submittedAt": "2025-07-01T10:00Z"
-}
-
-```
+- It's tagged with appropriate labels for categorization
+- JSON configuration is embedded in the issue
+- Metadata is added to your local copy for tracking

@@ -106,13 +106,11 @@ The Community page requires GitHub authentication to:
 ### Profile Cards
 
 **Memory Profiles:**
-- Light blue background (`bg-blue-50`)
-- Blue border and hover effects
+- Blue styling for identification
 - Memory stick icon for identification
 
 **Message Profiles:**
-- Light green background (`bg-green-50`)
-- Green border and hover effects
+- Green styling for identification
 - Message square icon for identification
 
 **Selected State:**

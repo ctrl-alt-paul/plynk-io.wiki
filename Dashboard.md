@@ -9,18 +9,14 @@ The **Dashboard** is the central hub of PLYNK-IO. It gives you a real-time view 
 The Dashboard header includes convenient access to both wizards:
 
 ### 🛠️ Device Wizard
-- **Purple gradient button** with wand icon
-- **Positioned** between Help (?) and Settings buttons
-- **Function:** Opens the Device Manager Wizard
-- **Use when:** Setting up new hardware devices
+- Opens the Device Manager Wizard
+- Use when setting up new hardware devices
 
 ### 🎮 Game Wizard
-- **Purple gradient button** with wand icon
-- **Positioned** between Device Wizard and Settings buttons
-- **Function:** Opens the Game Manager Wizard
-- **Use when:** Creating new game profiles
+- Opens the Game Manager Wizard
+- Use when creating new game profiles
 
-Both wizard buttons use consistent purple gradient styling (`bg-gradient-to-r from-purple-600 to-purple-700`) and provide step-by-step guidance for complex setup tasks.
+Both wizard buttons provide step-by-step guidance for complex setup tasks.
 
 ---
 

@@ -9,16 +9,14 @@ PLYNK-IO includes powerful **Wizards** that guide you through complex setup proc
 ### Accessing the Wizards
 
 **From Dashboard:**
-- **Device Wizard:** Purple gradient button with wand icon
-- **Game Wizard:** Purple gradient button with wand icon
-- Both buttons are positioned between the Help (?) and Settings buttons
+- **Device Wizard:** Opens the Device Manager Wizard
+- **Game Wizard:** Opens the Game Manager Wizard
 
 **From Device Manager:**
-- **Wizard Button:** Purple gradient button in the top-right toolbar
-- Opens the Device Manager Wizard directly
+- **Wizard Button:** Opens the Device Manager Wizard directly
 
 **From Game Manager:**
-- **Create Profile:** Button opens the Game Manager Wizard
+- **Create Profile:** Opens the Game Manager Wizard
 - **Community Integration:** Step 2 includes a Community button for finding profiles
 
 ---
@@ -127,41 +125,11 @@ The **Game Manager Wizard** helps you create complete game profiles by combining
 ### 🔗 Community Integration
 
 **Community Button in Step 2:**
-- Purple-themed section with helpful text
-- "Can't find your game?" prompt
-- Direct navigation to Community page
 - Helps users discover community-submitted profiles
-
-**Profile Discovery:**
+- Direct navigation to Community page
 - Browse memory and message profiles
 - Filter by emulator and profile type
 - Import community profiles directly
-- Seamless integration with wizard workflow
-
----
-
-## 🎨 Visual Design
-
-### Purple Gradient Styling
-
-**Consistent Design Language:**
-- `bg-gradient-to-r from-purple-600 to-purple-700`
-- `hover:from-purple-700 hover:to-purple-800`
-- White text with purple borders
-- Wand2 icon for wizard identification
-
-**Button Placement:**
-- Dashboard: Between Help (?) and Settings buttons
-- Device Manager: Top-right toolbar
-- Game Manager: Integrated into profile creation flow
-
-### Progress Indicators
-
-**Step-by-Step Progress:**
-- Visual progress bar showing completion
-- Step numbers and titles
-- Clear navigation (Back/Next buttons)
-- Validation feedback at each step
 
 ---
 
@@ -269,40 +237,4 @@ The **Game Manager Wizard** helps you create complete game profiles by combining
 - Check file format compatibility
 - Verify profile structure
 - Ensure all dependencies are met
-- Try importing step by step
-
----
-
-## 🔄 Integration with Other Features
-
-### Dashboard Integration
-
-**Quick Access:**
-- Wizard buttons prominently displayed
-- Consistent purple gradient styling
-- Easy access from main interface
-- Integrated with settings panel
-
-### Community System
-
-**Profile Discovery:**
-- Direct access to community profiles
-- Seamless import workflow
-- Quality indicators and voting
-- Community feedback integration
-
-### Device Management
-
-**Unified Workflow:**
-- Wizard results appear in device lists
-- Configuration validation
-- Connection state monitoring
-- Error reporting and recovery
-
-### Game Profile System
-
-**Complete Integration:**
-- Wizard-created profiles work immediately
-- Device mapping validation
-- Process monitoring setup
-- Output testing and validation 
+- Try importing step by step 
