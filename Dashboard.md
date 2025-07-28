@@ -1,6 +1,26 @@
 # 📊 Dashboard
 
-The **Dashboard** is the central hub of PLYNK-IO. It gives you a real-time view into the system’s current state — which game is running, what profiles are active, performance stats, and critical controls for attachment and diagnostics.
+The **Dashboard** is the central hub of PLYNK-IO. It gives you a real-time view into the system's current state — which game is running, what profiles are active, performance stats, and critical controls for attachment and diagnostics.
+
+---
+
+## 🧙‍♂️ Quick Access Wizards
+
+The Dashboard header includes convenient access to both wizards:
+
+### 🛠️ Device Wizard
+- **Purple gradient button** with wand icon
+- **Positioned** between Help (?) and Settings buttons
+- **Function:** Opens the Device Manager Wizard
+- **Use when:** Setting up new hardware devices
+
+### 🎮 Game Wizard
+- **Purple gradient button** with wand icon
+- **Positioned** between Device Wizard and Settings buttons
+- **Function:** Opens the Game Manager Wizard
+- **Use when:** Creating new game profiles
+
+Both wizard buttons use consistent purple gradient styling (`bg-gradient-to-r from-purple-600 to-purple-700`) and provide step-by-step guidance for complex setup tasks.
 
 ---
 
@@ -8,7 +28,7 @@ The **Dashboard** is the central hub of PLYNK-IO. It gives you a real-time view 
 
 The Dashboard provides detailed status for all core systems in real time:
 
-### 📊 Process and Messages Status
+### 📊 Message Listener and Memory Listener Status
 
 #### 🧩 Process Information
 
@@ -25,12 +45,12 @@ The Dashboard provides detailed status for all core systems in real time:
 
 #### 📬 Message System
 
-- **Message Status**: Connection state (waiting, active, inactive)
+- **Message Listener Status**: Connection state (waiting, active, inactive)
 - **Detection Mode**: Whether the system is actively detecting new games
 - **Message Speed**: Current message processing rate
 - **Timeout Countdown**: Time remaining before connection timeout
 
-This area helps you instantly see what’s running, what’s linked, and whether outputs are live or idle.
+This area helps you instantly see what's running, what's linked, and whether outputs are live or idle.
 
 ---
 
@@ -40,10 +60,10 @@ The following controls are available from the Dashboard:
 
 | Setting                                       | Description                                              |
 | --------------------------------------------- | -------------------------------------------------------- |
-| **Messages Listener**                         | Listen for game output messages                          |
+| **Message Listener**                          | Listen for game output messages                          |
 | **Disconnect Game Profile Due To Inactivity** | Detach the active profile if no message data is received |
 | **Timeout**                                   | Delay in minutes/seconds before disconnecting            |
-| **Process Monitor**                           | Auto-detect running processes and scan for matches       |
+| **Memory Listener**                           | Auto-detect running processes and scan for matches       |
 | **Scan Interval**                             | How often (in ms) to check for matching processes        |
 | **System Logging**                            | Enables logging of system events                         |
 | **Max Log Entries**                           | Controls how many log entries are stored                 |

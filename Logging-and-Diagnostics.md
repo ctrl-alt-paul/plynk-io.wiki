@@ -21,7 +21,7 @@ There are **16 predefined log categories**, each with its own color and icon:
 | --------------------- | ---- | ------ |
 | Warnings/Errors       | ⚠️   | Red    |
 | Startup Logs          | 🚀   | Indigo |
-| Process Monitor       | 🧠   | Yellow |
+| Memory Listener       | 🧠   | Yellow |
 | Memory Scanning       | 📈   | Green  |
 | Device Logs           | 🛠️   | Purple |
 | Dispatch Logs         | 📤   | Amber  |

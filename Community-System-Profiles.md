@@ -16,12 +16,14 @@ To use this feature:
 
 - Authenticate your GitHub account via the **GitHub** button in the navigation bar.  
 - Status shown by the GitHub icon (top-right):  
-  - 🟢 Green = Connected  
-  - 🔴 Red = Token expired  
-  - ⚪ Grey = Not connected  
+  - 🟢 Green = Connected and online
+  - 🟡 Yellow = Connected but offline (token stored locally)
+  - 🔴 Red = Token expired or disconnected
+  - ⚪ Grey = Not connected
 - Disconnect or reconnect any time
+- **Offline Mode:** Your authentication persists even without internet connection
 
-### 🔗 GitHub Integration Setup
+### �� GitHub Integration Setup
 
 **Connecting Your GitHub Account:**
 
@@ -43,6 +45,14 @@ To use this feature:
 - Manage your submitted profiles and votes  
 - Update or delete your previous feedback  
 - Access your contribution history
+
+**Offline Functionality:**
+
+- **Persistent Authentication:** Your GitHub token is stored locally and persists through network disconnections
+- **Automatic Reconnection:** When internet is restored, your connection is automatically revalidated
+- **Offline Indicators:** The GitHub icon shows yellow when you're offline but have a stored token
+- **Retry Connection:** Use the "Retry Connection" option in the GitHub dropdown to manually reconnect
+- **Graceful Degradation:** Community features show appropriate offline indicators when internet is unavailable
 
 ---
 
@@ -98,3 +108,5 @@ Once submitted:
   "submittedBy": "YourGitHubUser",
   "submittedAt": "2025-07-01T10:00Z"
 }
+
+```

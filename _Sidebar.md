@@ -6,7 +6,7 @@
   - [🚀 What is PLYNK-IO?](Getting-Started#-what-is-plynk-io)
   - [💻 Installing & Launching](Getting-Started#-installing--launching)
   - [🧭 App Layout Overview](Getting-Started#-app-layout-overview)
-  - [✅ What You’ll Need](Getting-Started#-what-youll-need)
+  - [✅ What You'll Need](Getting-Started#-what-youll-need)
 
 - [📊 Dashboard](Dashboard)
   - [🖥️ Live Monitoring Overview](Dashboard#️-live-monitoring-overview)
@@ -22,6 +22,16 @@
   - [🧪 Testing Your Mappings](Game-Manager#-testing-your-mappings)
   - [💾 Profile Management](Game-Manager#-profile-management)
   - [💡 Pro Tips](Game-Manager#-pro-tips)
+
+- [🌍 Community](Community)
+  - [🚀 Quick Start Guide](Community#-quick-start-guide)
+  - [🎯 Page Features](Community#-page-features)
+  - [🔐 Authentication Requirements](Community#-authentication-requirements)
+  - [📥 Downloading Profiles](Community#-downloading-profiles)
+  - [🎨 Visual Design](Community#-visual-design)
+  - [🔗 Integration with Other Pages](Community#-integration-with-other-pages)
+  - [💡 Pro Tips](Community#-pro-tips)
+  - [🔄 Updates & Maintenance](Community#-updates--maintenance)
 
 - [📥 Memory Manager](Memory-Manager)
   - [🚀 Quick Start Guide](Memory-Manager#-quick-start-guide)
@@ -58,6 +68,16 @@
   - [⚙️ Managing Devices](Device-Manager#️-managing-devices)
   - [🔧 Troubleshooting](Device-Manager#-troubleshooting)
   - [💡 Pro Tips](Device-Manager#-pro-tips)
+
+- [🧙‍♂️ Wizards](Wizards)
+  - [🚀 Quick Start Guide](Wizards#-quick-start-guide)
+  - [🛠️ Device Manager Wizard](Wizards#️-device-manager-wizard)
+  - [🎮 Game Manager Wizard](Wizards#-game-manager-wizard)
+  - [🎨 Visual Design](Wizards#-visual-design)
+  - [🔧 Advanced Features](Wizards#-advanced-features)
+  - [💡 Pro Tips](Wizards#-pro-tips)
+  - [🔧 Troubleshooting](Wizards#-troubleshooting)
+  - [🔄 Integration with Other Features](Wizards#-integration-with-other-features)
 
 - [⚡ Scripts](Scripts)
   - [🚀 Quick Start Guide](Scripts#-quick-start-guide)

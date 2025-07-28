@@ -72,7 +72,7 @@ Stores active device definitions and connection settings.
 
 ## 📖 Configuration Reference
 
-### 🧠 Process Monitor
+### 🧠 Memory Listener
 
 | Field | Type | Default | Description |
 |-------|------|---------|-------------|
