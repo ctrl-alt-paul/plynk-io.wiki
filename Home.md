@@ -208,7 +208,7 @@ Created by **CtrlAltPaul**, for people who love arcade rigs, cables everywhere, 
 
 ## 📫 Get Involved
 
-If this made your rig cooler, raise an Issue, submit a PR, or just star the repo.  
+If this made your rig cooler, raise an Issue, submit a PR, or just star the project.  
 Have an idea? Hit me up on GitHub or Reddit: **@CtrlAltPaul**
 
 ---

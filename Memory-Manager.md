@@ -189,7 +189,7 @@ Your vote helps others choose good profiles.
 
 ### Privacy
 
-- Only public repo access is requested  
+- Only public community access is requested  
 - Submissions are public for transparency
 
 You can disconnect your account any time.

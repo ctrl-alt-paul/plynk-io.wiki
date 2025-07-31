@@ -29,13 +29,13 @@ To use this feature:
 
 - Click the "Connect" button in the community browser  
 - Follow the device authentication flow on GitHub  
-- Grant permissions for reading user info and accessing public repositories  
+- Grant permissions for reading user info and accessing community features  
 - Your account will be linked for submitting and voting on profiles
 
 **Privacy and Security:**
 
 - Only your username is shared when submitting profiles  
-- No personal information or private repositories are accessed  
+- No personal information or private data is accessed  
 - You can disconnect your account at any time  
 
 
