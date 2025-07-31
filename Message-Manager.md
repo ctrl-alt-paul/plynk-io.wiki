@@ -107,7 +107,7 @@ When a supported game is running:
 
 ---
 
-## 🌐 GitHub Community Profiles
+## 🌐 Community Profiles
 
 ### Browse Profiles
 
@@ -137,20 +137,20 @@ When a supported game is running:
 
 ---
 
-## 🔗 GitHub Integration
+## 🔗 Community Integration
 
 ### Setup
 
-- Connect via the **GitHub** button in the community browser  
+- Connect via the **Connect** button in the community browser  
 - Authenticate using device code
 
 ### Privacy & Security
 
-- Your token is stored locally and encrypted  
-- Only your GitHub username is shared  
+- Your authentication is stored locally and encrypted  
+- Only your username is shared  
 - You can disconnect at any time
 
-🔒 GitHub is optional — local profiles work without it.
+🔒 Community login is optional — local profiles work without it.
 
 ---
 

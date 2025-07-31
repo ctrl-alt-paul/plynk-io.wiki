@@ -18,7 +18,7 @@ Before diving in, make sure you've followed `getting_started_dev.me`:
 ### 📁 Repo Structure
 
 - **Main Repository**: https://github.com/ctrl-alt-paul/plynk-io
-- **Community Profiles**: Submit via GitHub Issues
+- **Community Profiles**: Submit via Community Issues
 - **Docs & Wiki**: https://github.com/ctrl-alt-paul/plynk-io/wiki
 
 ---

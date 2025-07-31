@@ -4,9 +4,9 @@ The **Community System** in PLYNK-IO lets users share and discover working memor
 
 ---
 
-## 🔗 GitHub Integration
+## 🔗 Community Integration
 
-PLYNK-IO integrates with GitHub for:
+PLYNK-IO integrates with the community for:
 
 - **Submitting** memory and message profiles  
 - **Browsing** community-submitted profiles  
@@ -14,11 +14,11 @@ PLYNK-IO integrates with GitHub for:
 
 To use this feature:
 
-- Authenticate your GitHub account via the **GitHub** button in the navigation bar.  
-- Status shown by the GitHub icon (top-right):  
+- Authenticate your account via the **Connect** button in the navigation bar.  
+- Status shown by the Community icon (top-right):  
   - 🟢 Green = Connected and online
-  - 🟡 Yellow = Connected but offline (token stored locally)
-  - 🔴 Red = Token expired or disconnected
+  - 🟡 Yellow = Connected but offline (authentication stored locally)
+  - 🔴 Red = Authentication expired or disconnected
   - ⚪ Grey = Not connected
 - Disconnect or reconnect any time
 - **Offline Mode:** Your authentication persists even without internet connection
@@ -27,17 +27,17 @@ To use this feature:
 
 **Connecting Your GitHub Account:**
 
-- Click the "Connect GitHub" button in the community browser  
+- Click the "Connect" button in the community browser  
 - Follow the device authentication flow on GitHub  
 - Grant permissions for reading user info and accessing public repositories  
 - Your account will be linked for submitting and voting on profiles
 
 **Privacy and Security:**
 
-- Only your GitHub username is shared when submitting profiles  
+- Only your username is shared when submitting profiles  
 - No personal information or private repositories are accessed  
 - You can disconnect your account at any time  
-- All community submissions follow GitHub's terms of service
+
 
 **Account Management:**
 
@@ -48,10 +48,10 @@ To use this feature:
 
 **Offline Functionality:**
 
-- **Persistent Authentication:** Your GitHub token is stored locally and persists through network disconnections
+- **Persistent Authentication:** Your authentication is stored locally and persists through network disconnections
 - **Automatic Reconnection:** When internet is restored, your connection is automatically revalidated
-- **Offline Indicators:** The GitHub icon shows yellow when you're offline but have a stored token
-- **Retry Connection:** Use the "Retry Connection" option in the GitHub dropdown to manually reconnect
+- **Offline Indicators:** The Community icon shows yellow when you're offline but have stored authentication
+- **Retry Connection:** Use the "Retry Connection" option in the Community dropdown to manually reconnect
 - **Graceful Degradation:** Community features show appropriate offline indicators when internet is unavailable
 
 ---
@@ -73,7 +73,7 @@ Open the **Browse Community** dialog:
 Each profile entry includes:
 
 - Game name, emulator, submission date  
-- GitHub user and link to the GitHub issue  
+- Community user and link to the community submission  
 - Vote summary (✅ 5 / 🟡 1 / ❌ 0)  
 - Click **View JSON** to inspect full configuration  
 - Click **Import Profile** to save it as a community profile locally
@@ -95,7 +95,7 @@ Submission form includes:
 
 Once submitted:
 
-- Profile is uploaded to GitHub as a new issue  
+- Profile is uploaded to the community as a new submission  
 - It's tagged with appropriate labels for categorization
-- JSON configuration is embedded in the issue
+- JSON configuration is embedded in the submission
 - Metadata is added to your local copy for tracking

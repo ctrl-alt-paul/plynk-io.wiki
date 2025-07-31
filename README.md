@@ -9,7 +9,7 @@
 
 It happily listens to **MAME**, **TeknoParrot** (via Boomslangnz’s legendary OutputBlaster), and any other emulator shouting out `WM_COPYDATA`.  Or, if you’re the kind of person who enjoys living dangerously, you can skip the messages and rip data straight from memory using the magic you pulled from your favourite CheatEngine voodoo.
 
-PLYNK-IO also supports **GitHub-integrated Community Profiles** — because what’s better than your own overengineered setup? Everyone else’s. You can browse, download, and contribute memory and message profiles directly from within the app. Submit yours to the hive mind, vote on the good stuff, and skip the painful trial-and-error when someone else has already mapped every byte of weirdness for your game. It’s crowdsourced chaos, version-controlled.
+PLYNK-IO also supports **Community Profiles** — because what’s better than your own overengineered setup? Everyone else’s. You can browse, download, and contribute memory and message profiles directly from within the app. Submit yours to the community, vote on the good stuff, and skip the painful trial-and-error when someone else has already mapped every byte of weirdness for your game. It’s crowdsourced chaos, version-controlled.
 
 Many, many hours (and probably too much caffeine) have gone into getting this first release to a point where it doesn’t explode on launch. But this is just the beginning — if you’ve got suggestions, feature ideas, or spot something that needs fixing, I’m all ears. PLYNK-IO is built to grow, evolve, and get weirder — with your help.
 
@@ -30,9 +30,9 @@ Also in the works is PLYNK, a frontend game launcher (think LaunchBox, but less 
 - 🎨 **LED Effects** — fully map game values to segment colours, brightness, and animation profiles  
 - 📈 **Live Dashboard** — monitor game data, output activity, device health and logging in real time  
 - 📦 **JSON Config Profiles** — portable, shareable, editable outside the app
-- 🌐 **GitHub Community Integration** — submit, browse, import, and vote on memory/message profiles  
+- 🌐 **Community Integration** — submit, browse, import, and vote on memory/message profiles  
   - 🗳️ **Feedback System** — vote ✅ 🟡 ❌ on community profiles and leave feedback in-app  
-  - 🧾 **Profile Submission Tools** — submit your own profiles to GitHub directly from the app  
+  - 🧾 **Profile Submission Tools** — submit your own profiles to the community directly from the app  
 - 📡 **Live Log System** — 16 categories, filterable, stream-based, and exportable  
 - 🧠 **Auto Profile Detection** — identifies running games via process or messages  
 - 🪝 **Pointer Chain Support** — for deep memory lookups and dynamic addresses
@@ -80,7 +80,7 @@ Fine-tuned memory extraction:
 - Apply bitmasks, formatting, and inversion
 - Uses polling intervals (1ms–5s) and value caching
 - Visual inspection of raw vs transformed vs output value
-- GitHub Community Profile system: submit, browse, vote, and comment
+- Community Profile system: submit, browse, vote, and comment
 
 ---
 
@@ -91,7 +91,7 @@ WM_COPYDATA handler built for MAME-style output:
 - Triggers hardware dispatch in real-time
 - Supports `__MAME_START__` and `__GAME_NAME__` reserved keys
 - Reusable profiles for message-based output
-- GitHub Community Profile system: submit, browse, vote, and comment
+- Community Profile system: submit, browse, vote, and comment
 
 ---
 

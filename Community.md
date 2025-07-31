@@ -58,9 +58,9 @@ Each profile card displays:
 
 ## 🔐 Authentication Requirements
 
-### GitHub Sign-In Required
+### Authentication Required
 
-The Community page requires GitHub authentication to:
+The Community page requires authentication to:
 
 - **Browse Profiles:** View community-submitted memory and message profiles
 - **Download Profiles:** Import profiles to your local collection
@@ -68,17 +68,17 @@ The Community page requires GitHub authentication to:
 
 ### Authentication States
 
-**GitHub Icon Status:**
+**Community Connection Status:**
 - 🟢 **Green:** Connected and online
-- 🟡 **Yellow:** Connected but offline (token stored locally)
-- 🔴 **Red:** Token expired or disconnected
+- 🟡 **Yellow:** Connected but offline (authentication stored locally)
+- 🔴 **Red:** Authentication expired or disconnected
 - ⚪ **Grey:** Not connected
 
 ### Offline Functionality
 
-- **Persistent Authentication:** Your GitHub token is stored locally
+- **Persistent Authentication:** Your authentication is stored locally
 - **Automatic Reconnection:** Connection is restored when internet returns
-- **Retry Connection:** Manual reconnection option available in GitHub dropdown
+- **Retry Connection:** Manual reconnection option available in Community dropdown
 
 ---
 
@@ -181,8 +181,8 @@ The Community page works alongside existing functionality:
 - Ensure the profile format is compatible
 
 **Authentication Problems:**
-- Use the "Retry Connection" option in the GitHub dropdown
-- Check your GitHub account status
+- Use the "Retry Connection" option in the Community dropdown
+- Check your authentication status
 - Re-authenticate if necessary
 
 ---
@@ -193,7 +193,7 @@ The Community page works alongside existing functionality:
 
 - **Profile Validation:** Community submissions are reviewed for quality
 - **Vote System:** Community feedback helps identify reliable profiles
-- **Issue Tracking:** GitHub issues track submissions and discussions
+- **Issue Tracking:** Community submissions track submissions and discussions
 - **Quality Control:** Verified badges indicate tested and approved profiles
 
 ### Continuous Improvement

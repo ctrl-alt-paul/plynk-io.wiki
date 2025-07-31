@@ -55,5 +55,5 @@ Everything is modular — load what you need per game.
 
 - A game or emulator that exposes memory or message data
 - At least one output device: WLED, Serial, PacDrive, etc
-- (Optional) GitHub login to submit/vote on community profiles
+- (Optional) Sign in to submit/vote on community profiles
 

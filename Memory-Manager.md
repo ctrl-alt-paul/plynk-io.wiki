@@ -148,7 +148,7 @@ Community-imported profiles are saved separately from local ones.
 
 ---
 
-## 🌐 GitHub Community Profiles
+## 🌐 Community Profiles
 
 ### Browse Community
 
@@ -179,13 +179,13 @@ Your vote helps others choose good profiles.
 
 ---
 
-## 🔗 GitHub Integration
+## 🔗 Community Integration
 
-### Connect Your GitHub Account
+### Connect Your Account
 
-- Go to **Settings → GitHub Integration**  
+- Go to **Settings → Community Integration**  
 - Follow the Device Code flow  
-- Your token is stored locally and never shared
+- Your authentication is stored locally and never shared
 
 ### Privacy
 
