@@ -1,6 +1,6 @@
 # 🌍 Community Page
 
-The **Community Page** in PLYNK-IO provides a dedicated space to browse and discover memory and message profiles shared by the PLYNK-IO community. This centralized hub makes it easy to find working configurations for your favorite games.
+The **Community Page** in PLYNK-IO provides a dedicated space to browse, download, and manage memory and message profiles shared by the PLYNK-IO community. This centralized hub features a tabbed interface for different community interactions.
 
 ---
 
@@ -9,8 +9,20 @@ The **Community Page** in PLYNK-IO provides a dedicated space to browse and disc
 ### Accessing the Community Page
 
 1. **Navigation:** Click "Community" in the main navigation bar (positioned after "Game Manager")
-2. **Authentication:** If not signed in, you'll see a "Please sign in" message with a "Sign in with GitHub" button
-3. **Browse:** Once authenticated, you can browse both memory and message profiles in one unified interface
+2. **Authentication:** If not signed in, you'll see an "Authentication Required" message with a "Sign in to Community" button
+3. **Browse:** Once authenticated, you can access three different tabs for community interactions
+
+### Tab Overview
+
+The Community page features three main tabs:
+
+- **📚 Browse Community:** Discover and download community profiles
+- **📥 My Downloads:** View and manage your downloaded profiles
+- **📤 My Uploads:** View and manage your uploaded profiles
+
+---
+
+## 📚 Browse Community Tab
 
 ### What You'll Find
 
@@ -19,13 +31,9 @@ The **Community Page** in PLYNK-IO provides a dedicated space to browse and disc
 - **Community Submissions:** Profiles tested and verified by other PLYNK-IO users
 - **Vote Indicators:** See community feedback on profile quality and reliability
 
----
-
-## 🎯 Page Features
-
 ### 📋 Combined Profile Display
 
-The Community page shows **both** memory and message profiles in a single, unified interface:
+The Browse Community tab shows **both** memory and message profiles in a single, unified interface:
 
 - **Memory Profiles:** Displayed with blue styling and memory stick icons
 - **Message Profiles:** Displayed with green styling and message square icons
@@ -56,6 +64,72 @@ Each profile card displays:
 
 ---
 
+## 📥 My Downloads Tab
+
+### Overview
+
+The My Downloads tab shows all profiles you have downloaded from the community, providing a centralized view of your imported profiles.
+
+### Features
+
+**Profile Management:**
+- View all downloaded memory and message profiles
+- Access profile details and community feedback
+- Vote and comment on downloaded profiles
+- Clean interface without submission details
+
+**Profile Details:**
+- **Header:** Game name with "Downloaded" and "Memory/Message" badges
+- **Voting Section:** Community feedback bar for voting and commenting
+- **Profile Information:** Technical details (Process, Poll Interval, Outputs, etc.)
+- **Community Feedback:** Comments and votes from other users
+
+**Voting & Comments:**
+- Vote on profile quality (Working, Partially, Not Working)
+- Add comments to provide feedback
+- View existing community feedback
+- Update your votes and comments
+
+### Profile Information Display
+
+**Memory Profiles:**
+- Profile Name, Type, Process, Poll Interval, Memory Addresses count
+
+**Message Profiles:**
+- Profile Name, Type, Broadcast Name, Process, Message Outputs count
+
+---
+
+## 📤 My Uploads Tab
+
+### Overview
+
+The My Uploads tab displays all profiles you have uploaded to the community, allowing you to track your submissions and their community reception.
+
+### Features
+
+**Upload Management:**
+- View all your uploaded memory and message profiles
+- Track verification status of your submissions
+- Monitor community feedback and votes
+- Clean interface matching My Downloads format
+
+**Profile Details:**
+- **Header:** Game name with "Uploaded" and "Memory/Message" badges
+- **Verification Status:** Shows current verification status (Verified, Pending Verification, Unknown)
+- **Profile Information:** Technical details extracted from your submissions
+- **Community Feedback:** Comments and votes from other users
+
+**Profile Information Display:**
+
+**Memory Profiles:**
+- Profile Name, Type, Process, Poll Interval, Memory Addresses count
+
+**Message Profiles:**
+- Profile Name, Type, Broadcast Name, Process, Message Outputs count
+
+---
+
 ## 🔐 Authentication Requirements
 
 ### Authentication Required
@@ -65,6 +139,7 @@ The Community page requires authentication to:
 - **Browse Profiles:** View community-submitted memory and message profiles
 - **Download Profiles:** Import profiles to your local collection
 - **Vote & Comment:** Participate in community feedback
+- **Upload Profiles:** Submit your own profiles to the community
 
 ### Authentication States
 
@@ -86,8 +161,8 @@ The Community page requires authentication to:
 
 ### Import Process
 
-1. **Browse:** Find a profile you want to download
-2. **Select:** Click on the profile to view details
+1. **Browse:** Navigate to the Browse Community tab
+2. **Select:** Click on a profile to view details
 3. **Import:** Click "Import Profile" in the detail view
 4. **Save:** Choose a filename and save location
 5. **Access:** The profile will be available in your Memory Manager or Message Manager
@@ -102,6 +177,13 @@ The Community page requires authentication to:
 ---
 
 ## 🎨 Visual Design
+
+### Tab Interface
+
+**Three Main Tabs:**
+- **Browse Community:** Primary browsing and discovery interface
+- **My Downloads:** Personal collection of downloaded profiles
+- **My Uploads:** Personal collection of uploaded profiles
 
 ### Profile Cards
 
@@ -161,6 +243,20 @@ The Community page works alongside existing functionality:
 3. **Read Votes:** Higher approval ratings indicate better reliability
 4. **Check Dates:** Newer profiles may have updated game versions
 
+### Managing Your Downloads
+
+1. **Organize:** Use the My Downloads tab to track your imported profiles
+2. **Vote Responsibly:** Provide feedback on profiles you've tested
+3. **Update Votes:** Change your votes as you test profiles more thoroughly
+4. **Check Details:** Review profile information before using
+
+### Managing Your Uploads
+
+1. **Track Status:** Monitor verification status of your submissions
+2. **Respond to Feedback:** Address community comments and concerns
+3. **Update Profiles:** Submit improved versions based on feedback
+4. **Quality Control:** Ensure your submissions meet community standards
+
 ### Contributing to the Community
 
 1. **Test Profiles:** Try community profiles and provide feedback
@@ -171,7 +267,7 @@ The Community page works alongside existing functionality:
 ### Troubleshooting
 
 **Can't See Profiles:**
-- Ensure you're signed in with GitHub
+- Ensure you're signed in to the community
 - Check your internet connection
 - Try refreshing the page
 
@@ -184,6 +280,11 @@ The Community page works alongside existing functionality:
 - Use the "Retry Connection" option in the Community dropdown
 - Check your authentication status
 - Re-authenticate if necessary
+
+**Tab Navigation:**
+- Each tab loads data independently
+- Switch between tabs to access different features
+- My Downloads and My Uploads require authentication
 
 ---
 

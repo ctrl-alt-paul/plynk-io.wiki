@@ -89,6 +89,15 @@
   * [🔧 Troubleshooting](WLED-Profiles#-troubleshooting)
   * [💡 Pro Tips](WLED-Profiles#-pro-tips)
 
+* [🌍 Community](Community)
+
+  * [📚 Browse Community Tab](Community#-browse-community-tab)
+  * [📥 My Downloads Tab](Community#-my-downloads-tab)
+  * [📤 My Uploads Tab](Community#-my-uploads-tab)
+  * [🔐 Authentication Requirements](Community#-authentication-requirements)
+  * [📥 Downloading Profiles](Community#-downloading-profiles)
+  * [💡 Pro Tips](Community#-pro-tips)
+
 * [🌍 Community System Profiles](Community-System-Profiles)
 
   * [🔗 Community Integration](Community-System-Profiles#-community-integration)
