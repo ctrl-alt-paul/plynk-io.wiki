@@ -1,9 +1,8 @@
+
 # 🎮 PLYNK-IO — Player Link, Input Output
 
 [![Buy Me a Beer](https://github.com/ctrl-alt-paul/plynk-io/blob/main/buymeabeer.png)](https://buymeacoffee.com/ctrl_alt_paul)  
-[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on-GitHub-%23EA4AAA?logo=github)](https://github.com/sponsors/Ctrl-Alt-Paul)
-
-[📖 **View the full PLYNK-IO Wiki →**](https://github.com/ctrl-alt-paul/plynk-io/wiki)
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor%20on-GitHub-%23EA4AAA?logo=github)](https://github.com/sponsors/CtrlAltPaul)
 
 **PLYNK-IO** is a gloriously overengineered I/O control system for emulated arcade games. It hijacks game data in real time — from memory addresses to emulator broadcasts — and lets you fire it off to real-world devices like LEDs, serial devices, WLED devices, motors, solenoids, and anything else you can bolt to a cabinet.
 
@@ -30,6 +29,7 @@ Also in the works is PLYNK, a frontend game launcher (think LaunchBox, but less 
 - 🎨 **LED Effects** — fully map game values to segment colours, brightness, and animation profiles  
 - 📈 **Live Dashboard** — monitor game data, output activity, device health and logging in real time  
 - 📦 **JSON Config Profiles** — portable, shareable, editable outside the app
+- ⚡ **Scripts** — create custom automation sequences with conditional logic and device control
 - 🌐 **Community Integration** — submit, browse, import, and vote on memory/message profiles  
   - 🗳️ **Feedback System** — vote ✅ 🟡 ❌ on community profiles and leave feedback in-app  
   - 🧾 **Profile Submission Tools** — submit your own profiles to the community directly from the app  
@@ -114,12 +114,23 @@ Advanced lighting logic:
 
 ---
 
-### 🌐 GitHub Community Profiles
+### ⚡ Scripts
+Custom automation sequences:
+- Create programmable logic with If/ElseIf/Else conditional statements
+- Control PacDrive, WLED, Serial devices, and program execution
+- Test scripts with simulated input values in real-time
+- Chain multiple steps for sophisticated automation sequences
+- Drag-and-drop step reordering and visual script editing
+- Enable/disable scripts without deletion for easy management
+
+---
+
+### 🌐 Community Profiles
 Submit, browse, and vote on game profiles directly within the app.
-- **Submit Profiles** — Share your memory or message profiles with the community. Adds a new GitHub issue with full metadata and JSON payload.
+- **Submit Profiles** — Share your memory or message profiles with the community. Adds a new community submission with full metadata and JSON payload.
 - **Browse Community** — Explore shared profiles with vote counts, status labels, and import options. Filter by game name, emulator, or contributor.
 - **Vote on Accuracy** — Rate profiles as ✅ Working, 🟡 Partial, or ❌ Not Working. Add feedback to help other users.
-- **Secure OAuth** — GitHub login via device flow. Only public permissions are requested. Tokens are stored locally and encrypted.
+- **Secure OAuth** — GitHub login via device flow. Only public permissions are requested.
 - **Memory & Message Support** — The community system supports both Memory and Message profiles with the same submission and feedback workflow.
 > Every vote strengthens the community database — don’t just import, contribute!
 
@@ -127,7 +138,7 @@ Submit, browse, and vote on game profiles directly within the app.
 
 ### 📜 Logging System
 Custom-built for internal diagnostics:
-- 16 log categories: memory, message, WLED, dispatch, GitHub API, and more
+- 16 log categories: memory, message, WLED, dispatch, Community API, and more
 - Color-coded filtering UI with toggles per type
 - Real-time streaming via Electron IPC
 - Auto-scroll, virtualization, consolidation, and export to file
@@ -152,7 +163,7 @@ Game (Emulated)
 - Input signal mapping (buttons, encoders → game actions)  
 - GUI-based LED segment preview and effect testing  
 - Screen monitoring  
-- Profile sync to cloud or GitHub Gist  
+- Profile sync to cloud or Community Gist  
 - Replay & visualise logged output sessions
 
 ---

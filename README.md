@@ -114,12 +114,12 @@ Advanced lighting logic:
 
 ---
 
-### 🌐 GitHub Community Profiles
+### 🌐 Community Profiles
 Submit, browse, and vote on game profiles directly within the app.
-- **Submit Profiles** — Share your memory or message profiles with the community. Adds a new GitHub issue with full metadata and JSON payload.
+- **Submit Profiles** — Share your memory or message profiles with the community. Adds a new community submission with full metadata and JSON payload.
 - **Browse Community** — Explore shared profiles with vote counts, status labels, and import options. Filter by game name, emulator, or contributor.
 - **Vote on Accuracy** — Rate profiles as ✅ Working, 🟡 Partial, or ❌ Not Working. Add feedback to help other users.
-- **Secure OAuth** — GitHub login via device flow. Only public permissions are requested. Tokens are stored locally and encrypted.
+- **Secure OAuth** — GitHub login via device flow. Only public permissions are requested.
 - **Memory & Message Support** — The community system supports both Memory and Message profiles with the same submission and feedback workflow.
 > Every vote strengthens the community database — don’t just import, contribute!
 
@@ -127,7 +127,7 @@ Submit, browse, and vote on game profiles directly within the app.
 
 ### 📜 Logging System
 Custom-built for internal diagnostics:
-- 16 log categories: memory, message, WLED, dispatch, GitHub API, and more
+- 16 log categories: memory, message, WLED, dispatch, Community API, and more
 - Color-coded filtering UI with toggles per type
 - Real-time streaming via Electron IPC
 - Auto-scroll, virtualization, consolidation, and export to file
@@ -152,7 +152,7 @@ Game (Emulated)
 - Input signal mapping (buttons, encoders → game actions)  
 - GUI-based LED segment preview and effect testing  
 - Screen monitoring  
-- Profile sync to cloud or GitHub Gist  
+- Profile sync to cloud or Community Gist  
 - Replay & visualise logged output sessions
 
 ---

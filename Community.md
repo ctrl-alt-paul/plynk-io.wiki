@@ -51,7 +51,7 @@ Each profile card displays:
 - **Profile Type Badge:** Memory or Message indicator
 - **Verification Status:** Pending Verification or Verified badge
 - **Emulator Info:** Which emulator the profile is designed for
-- **Metadata:** User who submitted, submission date, GitHub issue number
+- **Metadata:** User who submitted, submission date, Community submission number
 - **Vote Indicators:** Community voting results (✅ Approved, 🟡 Pending, ❌ Rejected)
 
 ---
